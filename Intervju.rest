@@ -1,0 +1,39 @@
+Aplikacija za upravljanje personalnih taskova
+
+1. Da li postoji mogućnost registracije? Ako postoji:
+        a) Koji podaci se pored korisničkog imena i šifre traže prilikom registracije?
+	b) Da li se aplikacija može koristiti bez registracije?
+	c) Da li korisničko ime mora biti različito za svakog korisnika?
+2. Da li postoji mogućnost promjene teme aplikacije (npr. light, dark)?
+3. Da li se može podesiti boja svakog taska pojedinačno?
+4. Da li se taskovi mogu rasporediti u razne direktorije? Ako mogu:
+	a) Da li postoje glavni direktoriji i koji su (npr. "Unspecified", "To-do", "Done", "Postponed")?
+	b) Da li korisnik može praviti vlastite direktorije?
+	c) Da li postoji mogućnost pregleda svih taskova, a zatim klikom na direktorij pregled taskova koji su u tom direktoriju?
+	d) Da li se direktoriji mogu zakačiti na vrh ili označiti kao omiljeni?
+	e) Da li se direktoriji mogu sortirati na osnovu nekog kriterija?
+5. Da li se prilikom brisanja taskovi trajno brišu ili bivaju premješteni u neki direktorij, iz kojeg se onda mogu obrisati trajno?
+6. Da li se taskovi mogu zakačiti na vrh ili označiti kao omiljeni?
+7. Da li postoji mogućnost dodavanja bilješke uz task? Ako postoji:
+	a) Da li se u bilješku mogu dodati slike?
+	b) Koje je ograničenje bilješke (npr. 100 znakova)?
+8. Da li postoji mogućnost promjene jezika aplikacije, gdje bi ponuđeni jezici bili bosanski i engleski?
+9. Kako kreiranje i izmjena taska treba izgledati:
+ 	a) Koja polja trebaju biti ponuđena prilikom kreiranja taska i koja ne smiju ostati prazna (npr. ime taska, opis taska)?
+	b) Koja su ograničenja tih polja (npr. 20 znakova maksimalno ili zabrana korištenja nekih znakova u imenu taska)?
+	c) Da li se task može označiti kao task s prioritetom?
+	d) Da li task ima početak i završetak i može li se početak izostaviti, samo da ima završetak (tj. vrijeme do kad se mora uraditi task)?
+	e) Da li se rok taska može zadavati preko polja, gdje se unose sati, minute, dan, mjesec i godina?
+        f) Da li se može za rok odabrati "Nema roka"?
+	g) Da li taskovi mogu imati podsjetnik? Ako mogu:
+		a) Da li se taj podsjetnik može podesiti (npr. unos sati i minuta kada će se uključiti podsjetnik)?
+		b) Da li postoji mogućnost ponavljanja podsjetnika svaki dan dok se task ne izvrši?
+		c) Da li je podsjetnik u obliku notifikacije ili alarma?
+                d) Da li podsjetnik nastavlja biti aktivan, ako je tasku prošao rok?
+10. Da li postoji mogućnost pregleda taskova preko kalendara? Ako postoji:
+	a) Da li postoji mogućnost pregleda taskova po danu, sedmici, mjesecu i godini?
+	b) Da li postoji mogućnost dodavanja taskova preko kalendara?
+11. Da li se prilikom pregleda taskova može izabrati list view i grid view?
+12. Da li se taskovi mogu sortirati po nekom kriteriju i koji bi to kriteriji bili?
+13. Da li se korisničko ime i šifra mogu mijenjati i da li postoji ograničenje (npr. jednom u mjesecu zbog sigurnosti)?
+14. Šta se dešava s taskovima čiji je rok prošao (npr. da li se premještaju u direktorij "Overdue")?
