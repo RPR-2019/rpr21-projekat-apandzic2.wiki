@@ -28,7 +28,7 @@ Aplikacija za upravljanje personalnih taskova
 	g) Da li taskovi mogu imati podsjetnik? Ako mogu:
 		a) Da li se taj podsjetnik može podesiti (npr. unos sati i minuta kada će se uključiti podsjetnik)?
 		b) Da li postoji mogućnost ponavljanja podsjetnika svaki dan dok se task ne izvrši?
-		c) Da li je podsjetnik u obliku notifikacije ili alarma?
+		c) Da li je podsjetnik u obliku notifikacije?
                 d) Da li podsjetnik nastavlja biti aktivan, ako je tasku prošao rok?
 10. Da li postoji mogućnost pregleda taskova preko kalendara? Ako postoji:
 	a) Da li postoji mogućnost pregleda taskova po danu, sedmici, mjesecu i godini?
