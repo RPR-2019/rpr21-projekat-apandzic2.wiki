@@ -37,3 +37,32 @@ Aplikacija za upravljanje personalnih taskova
 12. Da li se taskovi mogu sortirati po nekom kriteriju i koji bi to kriteriji bili?
 13. Da li se korisničko ime i šifra mogu mijenjati i da li postoji ograničenje (npr. jednom u mjesecu zbog sigurnosti)?
 14. Šta se dešava s taskovima čiji je rok prošao (npr. da li se premještaju u direktorij "Overdue")?
+
+
+***
+Odgovori na pitanja:
+1. Pored username i passworda potrebno je unijeti ime, prezime te e-mail. Ostali podaci nisu neophodi. 
+   Aplikacija se ne može koristiti bez registracije.
+   Da. Vrši se validacija i po tom osnovu.
+2. Da. Omogučiti promjenu teme aplikacije.
+3. Da. Omogućiti promjenu boje taska.
+4. Taskovi ne moraju biti inicijalno podjeljeni u direktorije ali bi trebali sadržati status (to-do, done, postponed...).
+   Potrebno je omogućiti filtriranje taskova na osnovu njihovog statusa. 
+   Omogućiti sortiranje taskova na osnovu neih kriterija. Izbor tih kriterija prepuštenj je Vama na izbor.
+5. Taskovi se brisanjem trajno brišu (ne postoje više u bazi).
+6. Nije potrebno omogućiti kačenje taska za vrh. Omiljeni možete dodati kao posebnu vrstu statusa taska.
+7. Task podrazumijeva posjedovanje bilješki. U bilješke nije potrebno dodavati slike. Ograničenje bilješke ne postoji.
+8. Da, potrebno je omogućiti rad aplikacije na bosanskom i engleskom jeziku.
+9. Ime taska, opis taska su obavezni dok je status defaultno označen sa to-do. 
+   Nije potrebno posebno ograničavati ta polja.
+   Da. 
+   Task nije potrebno vremenski mapirati, potrebno je da ima samo završetak.
+   Da.
+   Da.
+   Nije potrebno da taskovi imaju podsjetnik.
+10. Moguće je pregledati taskove na osnovu njihovih završetaka.
+    Nije potrebno omogućiti dodavanje taskova preko kalendara.
+11. Da.
+12. Taskovi se mogu sortirati po određenom kriteriju. Izbor tih kriterija prepušten je Vama.
+13. Nije potrebno mijenjati korisničko ime i password.
+14. Takvim taskovima potrebno je staviti status overdue.
