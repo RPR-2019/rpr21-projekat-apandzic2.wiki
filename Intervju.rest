@@ -38,9 +38,10 @@ Aplikacija za upravljanje personalnih taskova
 13. Da li se korisničko ime i šifra mogu mijenjati i da li postoji ograničenje (npr. jednom u mjesecu zbog sigurnosti)?
 14. Šta se dešava s taskovima čiji je rok prošao (npr. da li se premještaju u direktorij "Overdue")?
 
-
 ***
+
 Odgovori na pitanja:
+
 1. a) Pored username i passworda potrebno je unijeti ime, prezime te e-mail. Ostali podaci nisu neophodi. 
    b) Aplikacija se ne može koristiti bez registracije.
    c) Da. Vrši se validacija i po tom osnovu.
